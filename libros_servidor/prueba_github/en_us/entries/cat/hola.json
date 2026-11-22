@@ -1,0 +1,1 @@
+{ "name": "Hola", "icon": "minecraft:paper", "category": "patchouli:cat", "pages": [ { "type": "patchouli:text", "text": "Si lees esto, el libro llego del server." } ] }
