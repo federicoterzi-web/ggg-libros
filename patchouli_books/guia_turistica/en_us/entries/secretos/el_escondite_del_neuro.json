@@ -9,7 +9,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(bold)$(4)Zona restringida. No preguntes.$()$()$(br)$(br)Un rincón escondido que le pertenece a Neuro y a nadie más. Nadie sabe bien qué pasa acá adentro: unos dicen que es un centro de operaciones, otros que es donde entrena a su ejército de subordinados. Si lo encontraste, hacé de cuenta que no viste nada y seguí caminando."
+      "text": "$(bold)$(4)Se mudó. Obvio que se mudó.$()$()$(br)$(br)Acá era el escondite de Neuro, pero alguien (vos, chismoso) lo encontró y el tipo levantó campamento más rápido que un inquilino que debe tres meses. Lo que quedó es un rejunte de pistas sobre dónde está el $(bold)nuevo$() escondite. Muy secreto todo, pero se olvidó de barrer."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Lo que dejó tirado:$()$(br)$(br)$(bold)• Pistas:$() dejó migas como Hansel y Gretel, pero con la sutileza de un pollo en un velorio. Seguilas.$(br)$(br)$(bold)• Su dignidad:$() no, esa no la dejó, nunca la tuvo.$(br)$(br)$(6)💡 El Consejo de Rozsier$()$(br)Si encontrás el escondite nuevo, no lo anuncies en el chat, butito. Que después se muda de vuelta y nos quedamos sin chisme."
     }
   ]
 }

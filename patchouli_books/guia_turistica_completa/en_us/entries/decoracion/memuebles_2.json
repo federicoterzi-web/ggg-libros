@@ -1,6 +1,6 @@
 {
-  "name": "Memuebles 2",
-  "icon": "pfm:acacia_classic_nightstand",
+  "name": "Shopping Plaza Rosa",
+  "icon": "minecraft:pink_banner",
   "category": "patchouli:decoracion",
   "priority": false,
   "secret": false,
@@ -8,11 +8,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "Para decorar tu casa y pasear a tu $(4)$(bold)\"mascotita\"$(). Si vas a invitar a alguien a tu base para hacer... \"cositas\", no los tengas sentados en un bloque de tierra húmeda. Un poco de dignidad. Para eso está Memuebles 2: dejá de vivir como cavernícola y gastá platita en diseño de interiores."
+      "text": "$(bold)$(d)Shopping Plaza Rosa$()$()$(br)$(br)Donde estaba Memuebles 2 ahora hay un centro comercial entero, con $(bold)de todo$(): si no lo vendés acá, no existe. Rosa por fuera, rosa por dentro, y con más escaleras mecánicas imaginarias que sentido común."
     },
     {
       "type": "patchouli:text",
-      "text": "$(bold)$(italic)¿Qué encontrás acá?$()$() Muebles de $(bold)Paladin Furnitures$() (todo el catálogo para que tu chocita parezca un palacio) y accesorios de $(bold)Leashable Collars$() (los mejores collares y correas para atar a tu femboy de confianza y sacarlo a pasear por el Spawn)."
+      "text": "$(bold)¿Quién lo construyó?$()$(br)$(br)$(bold)Constructora Neuro$(), obvio. El mismo que se esconde, deja pistas y se muda cada vez que lo encontrás. Así que si ves una pared rara o un pasillo que no lleva a ningún lado, no es un error de obra: es una pista.$(br)$(br)$(6)💡 El Consejo de Rozsier$()$(br)Vení con la billetera llena y el inventario vacío. Al revés no sirve."
     }
   ]
 }

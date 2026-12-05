@@ -1,0 +1,14 @@
+{
+  "name": "Therian Shop",
+  "icon": "minecraft:lead",
+  "category": "patchouli:comercio",
+  "priority": false,
+  "secret": false,
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(4)Acá ya no hay carne. Bueno, depende de cómo lo mires.$()$()$(br)Lo que antes era la carnicería ahora es la $(bold)Therian Shop$(). Vendemos $(bold)collares$(), el $(bold)clicker$() y toda la parafernalia de ese mod para que saques al lobo (o al gatito) que llevás adentro.$(br)$(br)No, no se compran therians. Preguntalo una vez más y te ponemos el collar a vos."
+    }
+  ]
+}

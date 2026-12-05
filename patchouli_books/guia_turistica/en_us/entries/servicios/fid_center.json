@@ -1,0 +1,19 @@
+{
+  "name": "FID Center",
+  "icon": "minecraft:anvil",
+  "category": "patchouli:servicios",
+  "advancement": "ggg:manga_cafe",
+  "priority": false,
+  "secret": false,
+  "sortnum": 0,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)$(4)Donde antes no había ni café ni manga, ahora hay fierros.$()$()$(br)$(br)Bienvenido al $(bold)FID Center$(), el gimnasio del $(bold)hermano de Rozsier$(). Sí, Rozsier tiene un hermano, y sí, el hermano sí levanta. La familia se repartió las virtudes: a uno le tocó el carisma y al otro los bíceps. No vamos a decir a quién le tocó qué."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)¿Qué hacés acá?$()$(br)$(br)$(bold)• Entrenar:$() para dejar de correr de los creepers con la respiración de un fumador.$(br)$(br)$(bold)• Mirarte al espejo:$() actividad principal del 90% de los socios.$(br)$(br)$(6)💡 El Consejo de Rozsier$()$(br)Mi hermano te va a decir que \"no hay excusas\". Hay excusas, butito. Pero no se las digas a él, que te pone a hacer piernas."
+    }
+  ]
+}
